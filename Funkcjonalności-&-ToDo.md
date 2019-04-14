@@ -14,7 +14,7 @@
 # LISTA
 
 1: Baza danych o potrawach zawierająca: nazwę potrawy, odwołanie do zdjęcia(?), opis potrawy, listę składników, sposób przygotowania  
-1: Layout wertykalny (horyzontalny również trzeba? dopytam ~ Szymon)  
+1: Layout wertykalny
 1:  
 ____
 2: Dodawanie przepisów  
