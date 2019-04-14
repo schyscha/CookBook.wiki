@@ -14,8 +14,8 @@
 # LISTA
 
 1: Baza danych o potrawach zawierająca: nazwę potrawy, odwołanie do zdjęcia(?), opis potrawy, listę składników, sposób przygotowania  
-1: Layout wertykalny
-1:  
+1: Layout wertykalny  
+1: Klasa(?) odpowiedzialna za wyświetlanie informacji o potrawie (może coś w stylu karty zdjęcia z instagrama albo tindera?) 
 ____
 2: Dodawanie przepisów  
 2: RatingBar przy każdej z potraw  
