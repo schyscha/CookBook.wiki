@@ -11,3 +11,9 @@
 * [Android-Debug-Database](https://github.com/amitshekhariitbhu/Android-Debug-Database)
 * [Glide](https://github.com/bumptech/glide)
 
+# Biblioteki w użyciu
+* [AndroidCharts](https://github.com/HackPlan/AndroidCharts)
+* [Android-Bootstrap](https://github.com/Bearded-Hen/Android-Bootstrap)
+* [Glide](https://github.com/bumptech/glide)
+
+
